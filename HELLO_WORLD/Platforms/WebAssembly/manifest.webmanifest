@@ -1,0 +1,10 @@
+{
+  "background_color": "#ffffff",
+  "description": "HELLO_WORLD",
+  "display": "standalone",
+  "name": "HELLO_WORLD",
+  "short_name": "HELLO_WORLD",
+  "start_url": "/index.html",
+  "theme_color": "#ffffff",
+  "scope": "/"
+}
